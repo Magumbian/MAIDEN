@@ -1,0 +1,8 @@
+torch
+torchaudio
+numpy
+scipy
+Pillow
+librosa>=0.10
+soundfile
+einops

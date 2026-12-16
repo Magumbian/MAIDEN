@@ -1,0 +1,28 @@
+{
+  "variant": "pre_full_pl_std",
+  "arguments": [
+    "--mix", "image:3,audio1:1",
+    "--lr", "2e-4",
+    "--audio-w", "0.001",
+    "--plateau",
+    "--steps", "1200000",
+    "--eval-every", "10000",
+    "--patience", "3",
+    "--max-decays", "4",
+    "--val-audio", "~/datasets/VCTK/vctk_ngan_val_mic1_zip.txt",
+    "--audio-zip",
+    "--audio-train", "~/datasets/VCTK/vctk_ngan_train_mic1_zip_trainsplit.txt",
+    "--audio-scales", "2,3,6",
+    "--seg", "24000",
+    "--audio-heldout", "/dev/null",
+    "--audio-loss", "ngan",
+    "--degrade", "ngan",
+    "--batch", "8",
+    "--batch-audio", "8",
+    "--patch", "192",
+    "--workers", "10",
+    "--workers-audio", "3",
+    "--ckpt-every", "10000",
+    "--time-limit-min", "1320"
+  ]
+}

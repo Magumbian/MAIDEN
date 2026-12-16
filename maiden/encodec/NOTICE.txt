@@ -1,0 +1,1 @@
+Vendored with package-relative imports from NGAN checkout (Meta encodec, MIT): conv.py norm.py msstftd.py (MS-STFT discriminator).
